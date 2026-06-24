@@ -1,0 +1,21 @@
+{
+  "name": "TradeLog Pro",
+  "short_name": "TradeLog",
+  "description": "India's trading journal for Crypto, NSE F&O, Intraday, Swing, Forex, MCX",
+  "start_url": "/app/dashboard",
+  "display": "standalone",
+  "background_color": "#0a0c10",
+  "theme_color": "#00d4aa",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["finance", "productivity"],
+  "lang": "en-IN",
+  "shortcuts": [
+    { "name": "Log Trade", "url": "/app/dashboard?action=log", "description": "Quickly log a new trade" },
+    { "name": "Checklist", "url": "/app/checklist", "description": "Pre-trade checklist" },
+    { "name": "Journal", "url": "/app/journal", "description": "View all trades" }
+  ]
+}
